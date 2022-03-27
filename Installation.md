@@ -6,13 +6,12 @@ These steps are for a brand new installation. If you wish to do a full re-instal
 
 If you have created your own repo of the sonos http api, then adapt the github path to point to your own repo:
 
-`sudo git clone https://github.com/jsiegenthaler/node-sonos-http-api.git`
-
-`cd node-sonos-http-api`
-
-`sudo npm install --production`
-
-`sudo npm start`
+```
+sudo git clone https://github.com/jsiegenthaler/node-sonos-http-api.git
+cd node-sonos-http-api
+sudo npm install --production
+sudo npm start
+```
 
 Once started, you should see references to Sonos rooms, etc.
 
