@@ -4,7 +4,8 @@ If your existing Sonos API installation is not working, or if you wish to do a f
 
 The following 6 commands will:
 1. Change to the home folder
-2. Delete any existing node-sonos-http-api folder. WARNING: this will also delete any custom settings.
+2. Delete any existing pm2 service, the example uses service name sonos-api
+3. Delete any existing node-sonos-http-api folder. WARNING: this will also delete any custom settings.
 3. Clone the node-sonos-http-api project to your raspberry pi
 4. Change directory to the new folder
 5. Install the node modules
@@ -19,14 +20,15 @@ Commands to execute:
 
 ```
 cd $home
+pm2 delete sonos-api
 sudo rm node-sonos-http-api -r
 sudo git clone https://github.com/jsiegenthaler/node-sonos-http-api.git
 cd node-sonos-http-api
 sudo npm install --production
-sudo chmod a+rw static/tts/
 sudo npm start
 ```
 
+When the service starts, it will create subfolders in the static/ folder. This is why you must start it at lease once.
 Once started, you should see references to Sonos rooms, etc.
 
 The last line should show:
@@ -36,3 +38,19 @@ INFO http server listening on 0.0.0.0 port 5005
 ```
 
 To stop the Sonos API and return to the command prompt, enter Ctrl-C
+
+## ReInstalling the Sonos API together pm2 to keep it running
+
+Run the pm2 startup:
+```
+pm2 startup
+sudo env PATH=$PATH:/usr/local/bin /usr/local/lib/node_modules/pm2/bin/pm2 startup systemd -u pi --hp /home/pi
+pm2 start server.js -x --name "sonos-api"
+```
+pm2 should now be running.
+
+Now reboot the pi:
+```
+sudo reboot
+```
+
