@@ -8,11 +8,11 @@ If all is working, you will see the Sonos API screen.
 
 Other urls to easily test the api:
 
-[http://192.168.0.100:5005/state](http://192.168.0.100:5005/state) show the state of the Sonos system
+[http://192.168.0.100:5005/state](http://192.168.0.100:5005/state) - Show the state of the Sonos system in JSON format.
 
-[http://192.168.0.100:5005/zones](http://192.168.0.100:5005/zones) show the Sonos zones
+[http://192.168.0.100:5005/zones](http://192.168.0.100:5005/zones) - Show the Sonos zones in JSON format.
 
-[http://192.168.0.100:5005/favorites](http://192.168.0.100:5005/favorites) show the Sonos stored favorites (if any are stored)
+[http://192.168.0.100:5005/favorites](http://192.168.0.100:5005/favorites) - Show the Sonos stored favorites (if any are stored) in JSON format.
 
-[http://192.168.0.100:5005/sayall/this%20is%20a%20test](http://192.168.0.100:5005/sayall/this%20is%20a%20test) say the phrase "this is a test" over all Sonos speakers
+[http://192.168.0.100:5005/sayall/this%20is%20a%20test](http://192.168.0.100:5005/sayall/this%20is%20a%20test) - Say the phrase "this is a test" over all Sonos speakers.
 
