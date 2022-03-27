@@ -2,7 +2,7 @@
 
 The following 4 steps will clone the node-sonos-http-api project to your raspberry pi, change directory to the new folder, install the node modules and then start the sonos http api service.
 
-These steps are for a brand new installation. if you wish to re-install the Sonos API, see the ReInstallation Wiki page.
+These steps are for a brand new installation. if you wish to re-install the Sonos API, see the [ReInstallation](ReInstallation) Wiki page.
 
 If you have created your own repo of the sonos http api, then adapt the github path to point to your own repo:
 
