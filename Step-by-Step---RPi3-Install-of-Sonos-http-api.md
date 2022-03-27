@@ -1,62 +1,33 @@
-Steps to install the sonos-http-api on a Raspberry Pi 3 (RPi 4 should work just the same)
-
-**BLANK SD CARD - Install Raspbian Buster**
-
-Download from https://www.raspberrypi.org/downloads/
-Use an application such as Win32DiskImager and a card reader to burn onto SD Card (or Flash drive)
-Before removing the SD card from the Card Reader use File explorer to view the content of the SD Card
-Place a file called SSH (no file extension) into the root folder of the SD Card. This will allow you SSH into the Pi and use it headless
-
-Place SD Card into Pi, connect Ethernet and apply power
-Use Advanced Port Scanner (PC) or Fing (mobile) to find the IP address of the PI
-Use Putty to SSH into the PI (enter IP address and port 22)
-Login into Pi
-* Username - pi
-* password - raspberry
-You can change the password if you like 
-
-
-
-**INSTALL NODE.JS & NPM**
-
-I use Node.js v8 here as there appears to be a conflict netween v10 and npm where npm doesn't work correctly. 
-Npm is included in the Node v8 release below
-
-Clone/Copy to the Pi
-* wget https://nodejs.org/dist/latest-v8.x/node-v8.16.2-linux-armv6l.tar.gz
-
-Extract & Install using
-* tar -xzf node-v8.17.0-linux-armv7l.tar.gz
-* cd node-v8.17.0-linux-armv7l
-* sudo cp -R * /usr/local/
-
-Reboot Pi using 
-* sudo reboot
-
-Use following commands to veryify install
-* node -v
-* npm -v
-
-
+Steps to install the sonos-http-api on a Raspberry Pi 4
 
 **INSTALL SONOS HTTP API**
 
-Clone http api files to PI
-* sudo git clone https://github.com/jishi/node-sonos-http-api.git 
-* ls (will display files folder)
-* cd node-sonos-http-api (change to api folder)
-* sudo npm install --production
-* sudo npm start (this will start sonos-http-api service)
-You should see references to sonos rooms, etc
+the following 4 steps will clone the http api files to your raspberry pi, change directory to the new folder, install the node modules and then start the sonos http api service. 
 
-Now open a browser and assuming your sonos zone/room name is Kitchen you can confirm that the api is working by entering the following 
-* http://<rpi_ip_address>:5005/kitchen/state
+If you have created your own repo of the sonos http api, then adapt the github path to point to your own repo:
 
-For me my rpi address is http://192.168.1.240:5005/kitchen/state
+`sudo git clone https://github.com/jsiegenthaler/node-sonos-http-api.git`
 
-You should see something like 
+`cd node-sonos-http-api`
 
-{"volume":13,"mute":false,"equalizer":{"bass":7,"treble":9,"loudness":true},"currentTrack":{"artist":"Cork's 96fm","title":"x-sonosapi-stream:s15078?sid=254","albumArtUri":"/getaa?s=1&u=x-sonosapi-stream%3as15078%3fsid%3d254","duration":0,"uri":"x-sonosapi-stream:s15078?sid=254","trackUri":"x-sonosapi-stream:s15078?sid=254","type":"radio","stationName":"Cork's 96fm","absoluteAlbumArtUri":"http://192.168.1.63:1400/getaa?s=1&u=x-sonosapi-stream%3as15078%3fsid%3d254"},"nextTrack":{"artist":"","title":"","album":"","albumArtUri":"","duration":0,"uri":""},"trackNo":1,"elapsedTime":25197,"elapsedTimeFormatted":"06:59:57","playbackState":"PLAYING","playMode":{"repeat":"none","shuffle":false,"crossfade":false}}
+`sudo npm install --production`
+
+`sudo npm start`
+
+You should see references to sonos rooms, etc.
+
+The last line should show
+
+`INFO http server listening on 0.0.0.0 port 5005`
+
+**TEST SONOS HTTP API**
+
+Now open a browser and open the following url, where ip_address is the ip address of your raspberry pi:
+
+http://ip_address:5005/
+
+If all is working, you will see the Sonos API screen.
+
 
 
 
