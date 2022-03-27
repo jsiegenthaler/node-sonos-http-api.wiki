@@ -1,1 +1,34 @@
-How to do a full reinstall
+## ReInstalling the Sonos API
+
+If your existing Sonos API installation is not working, or if you wisht o do a full re-install, then use the method shown here.
+
+The following 6 commands will 
+1. Change to the home folder
+2. Delete any existing node-sonos-http-api folder. WARNING: this will also delete any custom settings.
+3. Clone the node-sonos-http-api project to your raspberry pi
+4. Change directory to the new folder
+5. Install the node modules
+6. Start the sonos http api service. 
+
+These steps are to re-install an existing installation. If you wish to do a new install of the Sonos API, see the [Installation](Installation) Wiki page.
+
+If you have created your own repo of the sonos http api, then adapt the github path to point to your own repo.
+
+Commands to execute:
+
+```
+ch $home
+sudo rm node-sonos-http-api -r
+sudo git clone https://github.com/jsiegenthaler/node-sonos-http-api.git
+cd node-sonos-http-api
+sudo npm install --production
+sudo npm start
+```
+
+Once started, you should see references to Sonos rooms, etc.
+
+The last line should show:
+
+```
+INFO http server listening on 0.0.0.0 port 5005
+```
