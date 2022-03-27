@@ -14,5 +14,9 @@ Use this if your node-sonos-http-api Sonos API installation is broken and you wa
 ## [Automatic Startup](Automatic-Startup)
 How to configure your raspberry pi to always start the Sonos API on reboot and have it running as a process.
 
+## [Testing](Testing)
+How to easily test your node-sonos-http-api Sonos API installation and make sure it is running.
+
+
 
 https://github.com/jsiegenthaler/node-sonos-http-api/wiki/Step-by-Step---RPi3-Install-of-Sonos-http-api
