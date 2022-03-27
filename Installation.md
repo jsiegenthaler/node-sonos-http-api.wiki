@@ -3,7 +3,7 @@ These steps are for a brand new installation. If you wish to do a full re-instal
 ## Before you Start
 Make sure your raspberry pi installation is up to date by running these global update commands:
 ```
-ch $home
+cd $home
 sudo apt-get update
 sudo apt-get upgrade
 ```
