@@ -28,7 +28,6 @@ sudo npm install --production
 sudo npm start
 ```
 
-When the service starts, it will create subfolders in the static/ folder. This is why you must start it at lease once.
 Once started, you should see references to Sonos rooms, etc.
 
 The last line should show:
@@ -36,6 +35,8 @@ The last line should show:
 ```
 INFO http server listening on 0.0.0.0 port 5005
 ```
+
+If you wish to use TTS (text-to-speech), you need to execute at leas one text to speech command. the Sonos API will write a static/tts folder when the command is executed. This is why you must start it at lease once.
 
 To stop the Sonos API and return to the command prompt, enter Ctrl-C
 
