@@ -1,1 +1,1 @@
-to do
+How to do a full reinstall
