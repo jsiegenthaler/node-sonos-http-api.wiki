@@ -7,7 +7,7 @@ This Wiki was based on writings in the [jishi node-sonos-http-api Wiki](https://
 
 # [FAQ](FAQ)
 
-# [Step-by-Step New Installation](Step-by-Step New Installation)
+# [New Installation](New_Installation)
 
 For use with a brand new installation
 
