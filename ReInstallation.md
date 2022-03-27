@@ -32,3 +32,5 @@ The last line should show:
 ```
 INFO http server listening on 0.0.0.0 port 5005
 ```
+
+To stop the Sonos API and return to the command prompt, enter Ctrl-C
