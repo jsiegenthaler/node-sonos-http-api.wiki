@@ -5,10 +5,10 @@ I have written this Wiki to help other users who struggle to get the node-sonos-
 ## Credits
 This Wiki was based on writings in the [jishi node-sonos-http-api Wiki](https://github.com/jishi/node-sonos-http-api/wiki). Many thanks!
 
-## [New Installation](New Installation)
+## [New Installation](NewInstallation)
 How to do a brand new installation of the Sonos API.
 
-## [Re Installation](Re Installation)
+## [Re Installation](ReInstallation)
 Use this if your node-sonos-http-api installation is broken and you want to start again.
 
 ## [Automatic Startup](Automatic-Startup)
