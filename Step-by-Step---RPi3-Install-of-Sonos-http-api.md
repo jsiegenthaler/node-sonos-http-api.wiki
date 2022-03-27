@@ -2,7 +2,7 @@ Steps to install the sonos-http-api on a Raspberry Pi 4
 
 **INSTALL SONOS HTTP API**
 
-the following 4 steps will clone the http api files to your raspberry pi, change directory to the new folder, install the node modules and then start the sonos http api service. 
+The following 4 steps will clone the http api files to your raspberry pi, change directory to the new folder, install the node modules and then start the sonos http api service. 
 
 If you have created your own repo of the sonos http api, then adapt the github path to point to your own repo:
 
