@@ -28,6 +28,15 @@ http://ip_address:5005/
 
 If all is working, you will see the Sonos API screen.
 
+Other urls to test the api:
+
+http://ip_address:5005/status   show the status of the sonos system
+
+http://ip_address:5005/zones   show the sonos zones
+
+http://ip_address:5005/favorites   show the sonos stored favorites (if any are stored)
+
+
 
 
 
