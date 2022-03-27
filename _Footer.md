@@ -1,1 +1,1 @@
-[Home](Home) | [FAQ](FAQ) | [KeyCodes](KeyCodes) | [Siri](Siri) | [Shortcuts](Shortcuts) | [Automations](Automations) 
+[Home](Home) | [New Installation](NewInstallation) | [KeyCodes](KeyCodes) | [Siri](Siri) | [Shortcuts](Shortcuts) | [Automations](Automations) 
