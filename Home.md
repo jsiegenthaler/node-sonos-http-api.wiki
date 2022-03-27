@@ -5,11 +5,11 @@ I have written this Wiki to help other users who struggle to get the node-sonos-
 ## Credits
 This Wiki was based on writings in the [jishi node-sonos-http-api Wiki](https://github.com/jishi/node-sonos-http-api/wiki). Many thanks!
 
-## [New Installation](NewInstallation)
-How to do a brand new installation of the Sonos API.
+## [Installation](Installation)
+How to do a brand new installation of the node-sonos-http-api Sonos API.
 
 ## [Re Installation](ReInstallation)
-Use this if your node-sonos-http-api installation is broken and you want to start again.
+Use this if your node-sonos-http-api Sonos API installation is broken and you want to start again.
 
 ## [Automatic Startup](Automatic-Startup)
 How to configure your raspberry pi to always start the Sonos API on reboot and have it running as a process.
