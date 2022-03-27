@@ -2,7 +2,7 @@
 
 If your existing Sonos API installation is not working, or if you wisht o do a full re-install, then use the method shown here.
 
-The following 6 commands will 
+The following 6 commands will:
 1. Change to the home folder
 2. Delete any existing node-sonos-http-api folder. WARNING: this will also delete any custom settings.
 3. Clone the node-sonos-http-api project to your raspberry pi
