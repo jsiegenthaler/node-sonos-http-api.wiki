@@ -20,6 +20,22 @@ The last line should show
 
 `INFO http server listening on 0.0.0.0 port 5005`
 
+
+
+**FULL REINSTALL SONOS HTTP API**
+
+The following 5 steps will delete the existing installation, and do a full re-install. It is the same as above, but deletes the node-sonos-http-api folder before doing a new install. Use this if your sonos api is broken and you do not know why. WARNING: it will of course also delete any custom settings you may have stored!
+
+`sudo rm node-sonos-http-api -r`
+
+`sudo git clone https://github.com/jsiegenthaler/node-sonos-http-api.git`
+
+`cd node-sonos-http-api`
+
+`sudo npm install --production`
+
+`sudo npm start`
+
 **TEST SONOS HTTP API**
 
 Now open a browser and open the following url, where ip_address is the ip address of your raspberry pi:
