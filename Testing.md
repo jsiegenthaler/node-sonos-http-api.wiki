@@ -8,7 +8,7 @@ If all is working, you will see the Sonos API screen.
 
 Other urls to easily test the api:
 
-[http://192.168.0.100:5005/status](http://192.168.0.100:5005/status) show the status of the Sonos system
+[http://192.168.0.100:5005/state](http://192.168.0.100:5005/state) show the state of the Sonos system
 
 [http://192.168.0.100:5005/zones](http://192.168.0.100:5005/zones) show the Sonos zones
 
