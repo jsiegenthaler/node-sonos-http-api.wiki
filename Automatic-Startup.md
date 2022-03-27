@@ -14,7 +14,7 @@ sudo env PATH=$PATH:/usr/local/bin pm2 startup raspberry -u pi
 
 cd node-sonos-http-api
 
-sudo pm2 start server.js -x --name "sonos-api"
+pm2 start server.js -x --name "sonos-api"
 
 pm2 save (save the pm2 config)
 
