@@ -1,6 +1,6 @@
 ## Installing the Sonos API
 
-The following 5 commands will 
+The following 5 commands will:
 1. Change to the home folder
 2. Clone the node-sonos-http-api project to your raspberry pi
 3. Change directory to the new folder
