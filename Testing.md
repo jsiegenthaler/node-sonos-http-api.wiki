@@ -1,5 +1,3 @@
-## Testing the Sonos API
-
 Open a browser and go to the following url, replacing 192.168.0.100 with the ip address of your raspberry pi:
 
 [http://192.168.0.100:5005/](http://192.168.0.100:5005/)
