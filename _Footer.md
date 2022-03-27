@@ -1,1 +1,1 @@
-[Home](Home) | [Installation](Installation) | [ReInstallation](ReInstallation)
+[Home](Home) | [Installation](Installation) | [ReInstallation](ReInstallation) | [Automatic Startup](Auto-Startup)
