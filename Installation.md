@@ -1,3 +1,5 @@
+These steps are for a brand new installation. If you wish to do a full re-install of the Sonos API, see the [ReInstallation](ReInstallation) Wiki page.
+
 ## Installing the Sonos API
 
 The following 5 commands will:
@@ -6,8 +8,6 @@ The following 5 commands will:
 3. Change directory to the new folder
 4. Install the node modules
 5. Start the sonos http api service. 
-
-These steps are for a brand new installation. If you wish to do a full re-install of the Sonos API, see the [ReInstallation](ReInstallation) Wiki page.
 
 If you have created your own repo of the sonos http api, then adapt the github path to point to your own repo.
 
