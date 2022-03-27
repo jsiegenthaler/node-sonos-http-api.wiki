@@ -17,7 +17,7 @@ If you have created your own repo of the sonos http api, then adapt the github p
 Commands to execute:
 
 ```
-ch $home
+cd $home
 sudo rm node-sonos-http-api -r
 sudo git clone https://github.com/jsiegenthaler/node-sonos-http-api.git
 cd node-sonos-http-api
