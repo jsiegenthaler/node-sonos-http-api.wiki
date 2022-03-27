@@ -8,7 +8,8 @@ The following 6 commands will:
 3. Clone the node-sonos-http-api project to your raspberry pi
 4. Change directory to the new folder
 5. Install the node modules
-6. Start the sonos http api service. 
+6. Give permissions to all users to read and write to the tts folder (needed for text-to-speech when using pm2 to manage the process)
+7. Start the sonos http api service. 
 
 These steps are to re-install an existing installation. If you wish to do a new install of the Sonos API, see the [Installation](Installation) Wiki page.
 
@@ -22,6 +23,7 @@ sudo rm node-sonos-http-api -r
 sudo git clone https://github.com/jsiegenthaler/node-sonos-http-api.git
 cd node-sonos-http-api
 sudo npm install --production
+sudo chmod a+rw static/tts/
 sudo npm start
 ```
 
