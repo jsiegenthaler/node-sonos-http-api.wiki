@@ -1,6 +1,6 @@
-## ReInstalling the Sonos API
+If your existing Sonos API installation is not working, or if you wish to do a full re-install, then use the method shown here.
 
-If your existing Sonos API installation is not working, or if you wisht o do a full re-install, then use the method shown here.
+## ReInstalling the Sonos API
 
 The following 6 commands will:
 1. Change to the home folder
