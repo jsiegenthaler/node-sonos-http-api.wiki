@@ -5,6 +5,8 @@ I have written this Wiki to help other users who struggle to get the node-sonos-
 ## Credits
 This Wiki was based on writings in the [jishi node-sonos-http-api Wiki](https://github.com/jishi/node-sonos-http-api/wiki). Many thanks!
 
+# [FAQ](FAQ)
+
 # [Step-by-Step New Installation](Step-by-Step New Installation)
 For use with a brand new installation
 
