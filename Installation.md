@@ -1,6 +1,6 @@
 These steps are for a brand new installation. If you wish to do a full re-install of the Sonos API, see the [ReInstallation](ReInstallation) Wiki page.
 
-## Before you Start
+## Before you Start, Ensure your Raspberry Pi is Up-To-Date
 Make sure your raspberry pi installation is up to date by running these global update commands:
 ```
 cd $home
